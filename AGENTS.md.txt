@@ -1,0 +1,21 @@
+# Ykera - Diretrizes Arquiteturais e de Negócio
+
+## 1. Identidade e Interface
+- **Nome da Aplicação:** Ykera.
+- **Assistente de IA:** Jacy (ícone `Icons.nights_stay` em cor branca sobre fundo em gradiente).
+- **Design System:** Gradiente "Candy Pastel" (Rosa `#FC91B4` para Roxo `#A18CF5`). Botões, AppBars e destaques primários devem utilizar a cor sólida Roxa ou o gradiente.
+- **UX/UI:** Priorizar animações fluidas nas transições de ecrã e implementar gestos de deslize (swipe) para dispensar alertas no Fancafe ou interagir com os cartões de perfil.
+
+## 2. Regras de Negócio Core
+- **Perfis:** A triagem de registo divide as utilizadoras em 'Caloura' (até ao 4º período) e 'Veterana'.
+- **Match de Mentoria:** Cruzamento de dados num SQL unificado, unindo estudantes com base no curso e sobreposição de experiências (ex: estudante cotista, moradora de comunidade, experiência laboral, maternidade).
+- **Iniciativa de Chat:** A Caloura NUNCA toma a iniciativa. O campo de introdução de texto (TextField) do chat deve permanecer bloqueado para a caloura até a veterana enviar a primeira mensagem.
+- **Privacidade de Contacto:** O número de telefone deve ser mantido estritamente oculto na base de dados e na interface até a conversa atingir um patamar predefinido de mensagens, momento em que é revelado automaticamente.
+
+## 3. Fancafe e Alertas
+- Fórum em tempo real com tópicos (#Eventos, #Dúvidas, #Alertas).
+- **Intervenção Ativa da Jacy:** Se múltiplas utilizadoras de uma mesma localidade reportarem situações de risco num curto espaço de tempo (ex: incidentes na Linha Amarela, interdições em redor do Fundão, CT, CCMN ou vias do Méier), a Jacy deve afixar automaticamente um alerta de segurança no topo do Fancafe.
+
+## 4. Stack e Infraestrutura
+- **Frontend:** Flutter/Dart (arquitetura modular).
+- **Backend:** Supabase (PostgreSQL para armazenar os formulários unificados e funcionalidade Realtime para o Fancafe e os chats).
